@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10151b">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<title>肌力日誌</title>
+<link rel="stylesheet" href="./style.css?v=4">
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">▰</div><div><b>肌力日誌</b><small>我的重訓與體態追蹤</small></div></div>
+  <div class="row tight">
+    <button class="iconbtn" id="sync-badge" hidden title="雲端同步狀態">☁</button>
+    <button class="iconbtn" id="install" title="安裝 App">↓ 安裝</button>
+  </div>
+</header>
+<main id="app" aria-live="polite"><p>載入本機紀錄中…</p></main>
+<nav id="nav">
+  <button data-tab="train"><span>▤</span>訓練</button>
+  <button data-tab="plan"><span>☷</span>課表</button>
+  <button data-tab="exercises"><span>▦</span>動作庫</button>
+  <button data-tab="progress"><span>↗</span>進步</button>
+  <button data-tab="body"><span>◎</span>體態</button>
+  <button data-tab="settings"><span>⚙</span>設定</button>
+</nav>
+<dialog id="modal"><div id="dialog-content"></div></dialog>
+<dialog id="picker"><div id="picker-content"></div></dialog>
+<dialog id="photo-modal"><button class="close" id="close-photo">✕</button><img id="large-photo" alt="照片"></dialog>
+<div id="toast" role="status"></div>
+<div id="timer" hidden>
+  <small>組間休息</small><b id="timer-value">01:30</b>
+  <div class="row tight"><button data-tadj="-15">−15</button><button data-tadj="15">+15</button><button id="timer-stop">跳過</button></div>
+</div>
+<script src="./app.js?v=4" defer></script>
+</body>
+</html>
